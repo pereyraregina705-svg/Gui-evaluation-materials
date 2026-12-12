@@ -11,13 +11,19 @@ GUI 智能体测评方向的调研材料（CCF-A 论文清点 156 条 + 两份�
 | **参考文献清单（156 条）** | 论文标题/venue/年份/载体/形态/检查项，可用 GitHub 表格视图筛选 | [打开](Paper-research/参考文献.csv) |
 | **分布统计** | 按年份、会场族、载体、形态的篇数分布 | [打开](Paper-research/参考文献_分布统计.csv) |
 
-## 📁 原始文件
+## 📦 关于 Word / Excel 原件
 
-Word / Excel 原件在同一目录，需要编辑或另存时下载：
+仓库最新版本只保留 `.md` / `.csv`（便于直接阅读与 diff）。原始 docx / xlsx 仍完整保存在历史提交 **c4bb343** 中，需要时用以下任一方式取回：
 
-- `Paper-research/Agent靶场_研究现状与空白不足(1).docx`
-- `Paper-research/CCF-A_Agent靶场_调研报告_详版.docx`
-- `Paper-research/参考文献(1).xlsx`
+```bash
+# 取回全部原件到本地（不改变当前分支）
+git checkout c4bb343 -- "Paper-research/Agent靶场_研究现状与空白不足(1).docx" \
+                        "Paper-research/CCF-A_Agent靶场_调研报告_详版.docx" \
+                        "Paper-research/参考文献(1).xlsx"
+
+# 或直接在网页上查看/下载
+# https://github.com/pereyraregina705-svg/Gui-evaluation-materials/tree/c4bb343/Paper-research
+```
 
 ## 说明
 
