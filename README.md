@@ -15,7 +15,7 @@ GUI 智能体测评方向的调研材料（CCF-A 论文清点 156 条 + 两份�
 ## 📚 引用
 
 - `Paper-research/references.bib` —— BibTeX，可直接导入 Zotero / EndNote / Overleaf。
-- 作者信息由 arXiv 与 Crossref 自动补全，个别条目光靠标题匹配可能不准，引用前请扫一眼。
+- 作者由 arXiv / Crossref / USENIX 官网自动补全；**仅 P117（ComplexWorld）缺作者**，且其 venue 本身标注为待核实，引用前请人工确认。
 
 ## 📦 关于 Word / Excel 原件
 
