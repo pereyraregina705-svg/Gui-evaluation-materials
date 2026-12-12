@@ -1,0 +1,63 @@
+维度,取值,篇数
+按年份,,
+,2021,2
+,2022,3
+,2023,5
+,2024,43
+,2025,41
+,2026,62
+按会场,,
+,AAAI,4
+,ACL,14
+,ACL (Findings),4
+,ACM CCS,7
+,ASE,5
+,CHI,4
+,CSCW,1
+,CVPR,4
+,ECCV,1
+,EMNLP,2
+,FSE,5
+,ICCV,1
+,ICLR,23
+,ICLR（待核实）,1
+,ICML,11
+,ICSE,4
+,IEEE S&P,7
+,IJCAI,1
+,IMWUT,2
+,ISSTA,4
+,KDD,1
+,MobiCom,3
+,NAACL (Findings),1
+,NDSS,3
+,NeurIPS,13
+,NeurIPS (D&B),8
+,PACMSE (ISSTA/FSE),1
+,SIGIR,6
+,TSE,3
+,USENIX Security,4
+,WWW,1
+,arXiv（待核实）,4
+,arXiv（未见 CCF A 正式发表）,2
+,arXiv（预印本）,1
+按载体,,
+,Web,26
+,云,2
+,多智能体,1
+,多轮对话,4
+,工具API,35
+,手机,27
+,桌面,10
+,桌面/手机,2
+,网络靶场,7
+,通用,42
+按形态,,
+,其他,19
+,判定方法,20
+,基准,39
+,实证/测量,11
+,攻防基准,18
+,数据集+协议,9
+,沙箱,6
+,环境,34
