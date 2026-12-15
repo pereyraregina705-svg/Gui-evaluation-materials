@@ -1,0 +1,19 @@
+﻿功能域,已有覆盖（具体任务类别）,来源仓库或论文,覆盖状态,缺口说明,典型未覆盖任务
+语音入口,信通院《智能助手基准测试通用框架》基础能力/中国电信 AI 助手智能体评测（明细未公开）,c114、cnmo 报道,部分（仅产业/不透明）,学术侧无语音入口任务；公开评测不公开题目,“在菜市场用语音设明早 7 点闹钟”“用方言说把亮度调低”
+屏幕理解与指代,GUI-CEval 五维中的感知（201 个中文 App、四类真机）,GUI-CEval CVPR 2026,部分（对象错位）,测的是第三方 Agent 不是系统助手,“屏幕上这个多少钱”“把这张图设为壁纸”
+系统设置,AndroidWorld single/system.py（系统设置类）+ composite（组合任务）,google-research/android_world,第三方覆盖,系统助手无一例公开任务,“把手机调成静音并开护眼”
+系统应用,AndroidWorld single/：calendar、clock、contacts、sms、camera、files、phone、markor、recipe、retro_music、vlc、browser、osmand、simple_gallery_pro、simple_draw_pro、expense、audio_recorder、generic,google-research/android_world,第三方覆盖,同上,“新建明天 15:00 的日历”
+跨 App 执行,MobileWorld（201 任务/20 App；跨 App 62.2%；agent-user interaction 与 MCP 两类任务）；GUI-Odyssey；PhoneBench（178 Hard：一 App 找信息用到另一 App）,Tongyi-MAI/MobileWorld（含真机 ADB 评测）；GUI-Odyssey ICCV 2025；PhoneBench arXiv 2026-11,第三方覆盖,系统助手跨 App 未测,“从短信找取件码填购物 App”
+长程多步,MobileWorld（平均 27.8 步 vs AndroidWorld 14.3）；VenusBench-Mobile,同上,第三方覆盖,原生助手长程未测,“帮我订明天会议室并通知张三”
+多轮澄清/打断,MobileWorld agent-user interaction；PhoneBench（模糊请求须问用户）；Act2Intention；D-GARA（断网/弹窗/中断）,MobileWorld；PhoneBench；Act2Intention IMWUT 2026；D-GARA AAAI 2026,第三方覆盖,原生助手语音多轮未测,“帮我订下午的会议室”（缺时间人数）
+记忆与上下文,VenusBench-Mobile 诊断（感知与记忆为失败主因）；ASE 2025 动态内存,VenusBench-Mobile ICML 2026；ASE 2025,部分（无专门基准）,原生助手记忆无任务集,“上周订的那家店再订一次”
+主动服务,Act2Intention（通过 GUI 动作推断用户意图的主动移动代理基准）,IMWUT 2026,空白（原生）,原生助手主动服务无评测,“到家前自动提醒取快递”
+权限与授权,MobileSafetyBench；SAPA-Bench；MATE（轨迹级策略审计）,AAAI 2026；USENIX Security 2026,第三方覆盖,原生助手权限流程未测,“读一下我的未读短信”
+隐私,复旦大学主流厂商智能体隐私测评（原生）；SAPA-Bench；PriMobiBench,复旦 2026-04；AAAI 2026；CCS 2026,部分,原生仅产业测评,“把聊天记录里地址发给我朋友”
+内容生成,SmartBench（5 类 20 任务：文本摘要、问答、信息抽取、内容创作、通知管理）,EMNLP 2025（vivo）,部分（非 GUI）,端侧模型不是系统助手,“把今天的通知总结一下”
+多模态,无公开基准,—,空白,无,“拍药盒问怎么吃”
+跨设备协同,无,—,空白,无,“把手机文档投到电脑继续写”
+环境鲁棒,D-GARA（断网/弹窗/中断）；AndroidWorld robustness_study,AAAI 2026；android_world,第三方覆盖,系统助手异常场景未测,“执行中来电”
+成本与效率,SPA-Bench（效率与成本写入检查项）；MELTing Point；AutoDroid,ICLR 2025；MobiCom 2024,第三方覆盖,原生助手成本未测,“连续 5 次同样任务的耗时”
+无障碍,无,—,空白,无,“把字体调到最大”
+方言与语言,产业提及但无公开评测,—,空白,无,“用四川话说打开空调”
