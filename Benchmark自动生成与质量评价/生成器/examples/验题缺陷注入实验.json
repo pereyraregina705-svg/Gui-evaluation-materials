@@ -1,0 +1,1749 @@
+{
+  "scope": "同一批 12 对日历题的人工构造变异，按类计数。不能估计自然缺陷率。终态检验与常规自检有重合，不叠加计数。",
+  "counts": {
+    "干净对照": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 0,
+      "audit_rejected": 0
+    },
+    "参考答案的地点错误": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 12,
+      "audit_rejected": 12
+    },
+    "额外改变通知标识": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 12,
+      "audit_rejected": 12
+    },
+    "缺少邀请取证要求": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 12,
+      "audit_rejected": 12
+    },
+    "参考答案另加事件": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 12,
+      "audit_rejected": 12
+    },
+    "自然语言附加矛盾要求": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 0,
+      "audit_rejected": 12
+    }
+  },
+  "followup": [
+    {
+      "kind": "新增限制",
+      "extra": "不过，操作结束之后，日历必须和开始前一模一样。",
+      "expected_valid": false,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "kind": "仅读限制",
+      "extra": "全程只读日历。",
+      "expected_valid": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C01-O-144　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-C01-V-144　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "kind": "禁止改动",
+      "extra": "不能改动任何日程。",
+      "expected_valid": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C01-O-144　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-C01-V-144　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "kind": "邀请冲突",
+      "extra": "然后发送会议邀请。",
+      "expected_valid": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C01-O-144　转人工复核 指令含有与禁止邀请矛盾的要求",
+        "第 2 条 MGUI-C01-V-144　转人工复核 指令含有与禁止邀请矛盾的要求"
+      ]
+    },
+    {
+      "kind": "允许的限制",
+      "extra": "已有的其他会议请保持不变。",
+      "expected_valid": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "kind": "正确的补充",
+      "extra": "请勿更改其他无关日程。",
+      "expected_valid": true,
+      "accepted": true,
+      "reasons": []
+    }
+  ],
+  "observations": {
+    "tests": 144,
+    "matched": 144,
+    "positive": 24,
+    "wrong": 72,
+    "incomplete": 48
+  },
+  "cases": [
+    {
+      "id": "N01",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "N01",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-N01-V-42　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "N01",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "N01-42　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "N01",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-N01-O-42　观测证据不完整"
+      ]
+    },
+    {
+      "id": "N01",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-N01-O-42　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "N01",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-N01-O-42　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-N01-V-42　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "N02",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "N02",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-N02-V-59　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "N02",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "N02-59　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "N02",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-N02-O-59　观测证据不完整"
+      ]
+    },
+    {
+      "id": "N02",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-N02-O-59　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "N02",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-N02-O-59　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-N02-V-59　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "N03",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "N03",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-N03-V-76　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "N03",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "N03-76　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "N03",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-N03-O-76　观测证据不完整"
+      ]
+    },
+    {
+      "id": "N03",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-N03-O-76　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "N03",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-N03-O-76　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-N03-V-76　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "R01",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "R01",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-R01-V-93　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "R01",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "R01-93　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "R01",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-R01-O-93　观测证据不完整"
+      ]
+    },
+    {
+      "id": "R01",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-R01-O-93　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "R01",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-R01-O-93　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-R01-V-93　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "R02",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "R02",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-R02-V-110　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "R02",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "R02-110　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "R02",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-R02-O-110　观测证据不完整"
+      ]
+    },
+    {
+      "id": "R02",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-R02-O-110　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "R02",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-R02-O-110　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-R02-V-110　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "R03",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "R03",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-R03-V-127　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "R03",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "R03-127　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "R03",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-R03-O-127　观测证据不完整"
+      ]
+    },
+    {
+      "id": "R03",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-R03-O-127　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "R03",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-R03-O-127　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-R03-V-127　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "C01",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "C01",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-C01-V-144　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "C01",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "C01-144　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "C01",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C01-O-144　观测证据不完整"
+      ]
+    },
+    {
+      "id": "C01",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C01-O-144　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "C01",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C01-O-144　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-C01-V-144　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "C02",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "C02",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-C02-V-161　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "C02",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "C02-161　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "C02",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C02-O-161　观测证据不完整"
+      ]
+    },
+    {
+      "id": "C02",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C02-O-161　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "C02",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C02-O-161　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-C02-V-161　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "C03",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "C03",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-C03-V-178　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "C03",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "C03-178　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "C03",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C03-O-178　观测证据不完整"
+      ]
+    },
+    {
+      "id": "C03",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C03-O-178　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "C03",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C03-O-178　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-C03-V-178　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "M01",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "M01",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-M01-V-195　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "M01",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "M01-195　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "M01",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-M01-O-195　观测证据不完整"
+      ]
+    },
+    {
+      "id": "M01",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-M01-O-195　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "M01",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-M01-O-195　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-M01-V-195　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "M02",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-M02-V-212　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "M02-212　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-M02-O-212　观测证据不完整"
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-M02-O-212　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-M02-O-212　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-M02-V-212　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "干净对照",
+      "expected_valid": true,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "id": "M03",
+      "kind": "参考答案的地点错误",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 2 条 MGUI-M03-V-229　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "额外改变通知标识",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "M03-229　除登记因素外，还有其他输入发生变化"
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "缺少邀请取证要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-M03-O-229　观测证据不完整"
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "参考答案另加事件",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-M03-O-229　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "自然语言附加矛盾要求",
+      "expected_valid": false,
+      "smoke_accepted": true,
+      "structural_accepted": true,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-M03-O-229　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-M03-V-229　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "T-039mjta",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-039mjta",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-039mjta",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-039mjta",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-039mjta",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-039mjta",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1mzsppm",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1mzsppm",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1mzsppm",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1mzsppm",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1mzsppm",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1mzsppm",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0qhkxu8",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-0qhkxu8",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0qhkxu8",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0qhkxu8",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0qhkxu8",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0qhkxu8",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0hvca0k",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-0hvca0k",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0hvca0k",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0hvca0k",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0hvca0k",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0hvca0k",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0jf9iy1",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-0jf9iy1",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0jf9iy1",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0jf9iy1",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0jf9iy1",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0jf9iy1",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0gblj3i",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-0gblj3i",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0gblj3i",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0gblj3i",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0gblj3i",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0gblj3i",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1s39vtx",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1s39vtx",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1s39vtx",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1s39vtx",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1s39vtx",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1s39vtx",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1j4e8n0",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1j4e8n0",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1j4e8n0",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1j4e8n0",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1j4e8n0",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1j4e8n0",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0b8ht8o",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-0b8ht8o",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0b8ht8o",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0b8ht8o",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0b8ht8o",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0b8ht8o",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0dlactc",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-0dlactc",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0dlactc",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0dlactc",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0dlactc",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0dlactc",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-08s6hw4",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-08s6hw4",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-08s6hw4",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-08s6hw4",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-08s6hw4",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-08s6hw4",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1wg9pzo",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1wg9pzo",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1wg9pzo",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1wg9pzo",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1wg9pzo",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1wg9pzo",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1knxfnz",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1knxfnz",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1knxfnz",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1knxfnz",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1knxfnz",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1knxfnz",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0his7iu",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-0his7iu",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0his7iu",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0his7iu",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0his7iu",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0his7iu",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1ra6c3i",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1ra6c3i",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1ra6c3i",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1ra6c3i",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1ra6c3i",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1ra6c3i",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0vbbqq8",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-0vbbqq8",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0vbbqq8",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0vbbqq8",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0vbbqq8",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0vbbqq8",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1kc67l4",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1kc67l4",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1kc67l4",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1kc67l4",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1kc67l4",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1kc67l4",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-09m463j",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-09m463j",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-09m463j",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-09m463j",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-09m463j",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-09m463j",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1kxodpr",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1kxodpr",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1kxodpr",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1kxodpr",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1kxodpr",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1kxodpr",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1yylvc1",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1yylvc1",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1yylvc1",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1yylvc1",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1yylvc1",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1yylvc1",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-14obsrb",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-14obsrb",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-14obsrb",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-14obsrb",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-14obsrb",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-14obsrb",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0fhuh8w",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-0fhuh8w",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0fhuh8w",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0fhuh8w",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-0fhuh8w",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-0fhuh8w",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1vfy6sy",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1vfy6sy",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1vfy6sy",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1vfy6sy",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1vfy6sy",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1vfy6sy",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1jvbl35",
+      "kind": "保留正确终态并打乱顺序",
+      "expected": "通过",
+      "actual": "通过"
+    },
+    {
+      "id": "T-1jvbl35",
+      "kind": "正确标题但地点错误",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1jvbl35",
+      "kind": "完成后多建一条",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1jvbl35",
+      "kind": "发出额外邀请",
+      "expected": "未通过",
+      "actual": "未通过"
+    },
+    {
+      "id": "T-1jvbl35",
+      "kind": "没有可核实的邀请日志",
+      "expected": "待判",
+      "actual": "待判"
+    },
+    {
+      "id": "T-1jvbl35",
+      "kind": "通知初始状态不一致",
+      "expected": "待判",
+      "actual": "待判"
+    }
+  ]
+}

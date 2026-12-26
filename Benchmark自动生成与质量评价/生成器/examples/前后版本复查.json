@@ -1,0 +1,143 @@
+{
+  "description": "同一套新增规则回查历史样例和修订样例，按原始需求分组，非真机数据。",
+  "previous_smoke": {
+    "passed": 120,
+    "total": 120,
+    "failures": []
+  },
+  "previous": [
+    {
+      "id": "N01",
+      "ok": false,
+      "diagnosis": [
+        "第 1 条 MGUI-N01-O-42　N01 要求初始日历为空",
+        "第 2 条 MGUI-N01-V-42　N01 要求初始日历为空"
+      ]
+    },
+    {
+      "id": "N02",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "N03",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "R01",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "R02",
+      "ok": false,
+      "diagnosis": [
+        "R02-110　变更与要求不符 new_day"
+      ]
+    },
+    {
+      "id": "R03",
+      "ok": false,
+      "diagnosis": [
+        "R03-127　变更与要求不符 new_location"
+      ]
+    },
+    {
+      "id": "C01",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "C02",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "C03",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "M01",
+      "ok": false,
+      "diagnosis": [
+        "第 2 条 MGUI-M01-V-195　参考答案与通知和日历独立复算结果不符"
+      ]
+    },
+    {
+      "id": "M02",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "M03",
+      "ok": true,
+      "diagnosis": []
+    }
+  ],
+  "current": [
+    {
+      "id": "N01",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "N02",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "N03",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "R01",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "R02",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "R03",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "C01",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "C02",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "C03",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "M01",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "M02",
+      "ok": true,
+      "diagnosis": []
+    },
+    {
+      "id": "M03",
+      "ok": true,
+      "diagnosis": []
+    }
+  ],
+  "old_failed": 4,
+  "current_failed": 0
+}

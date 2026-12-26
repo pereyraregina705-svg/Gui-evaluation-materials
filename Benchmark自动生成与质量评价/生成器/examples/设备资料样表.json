@@ -1,0 +1,10 @@
+{
+  "environment": {
+    "oem": "待选",
+    "device_model": "待填写",
+    "os_version": "待填写",
+    "assistant_entry": "待确认",
+    "environment_type": "待选择"
+  },
+  "evidence": []
+}

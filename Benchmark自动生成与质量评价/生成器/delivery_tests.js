@@ -1,0 +1,34 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('node:path');
+const Q=require('./audit'),G=require('./generator'),S=require('./studio'),F=require('./fixtures'),D=require('./dataset_review');
+const history=S.parse(fs.readFileSync(path.join(__dirname,'regression','历史样例_仅供回归.jsonl'),'utf8'));
+const a=D.audit(history),b=S.generate(),c=D.audit(b.privateRows);
+assert.equal(a.smoke_passed_pairs,12);
+assert.equal(a.rejected_pairs,4);
+assert.equal(c.pass_pairs,12);
+assert.equal(c.unique_material,24);
+assert.equal(D.audit(b.privateRows.slice(1)).rejected_pairs,1);
+const dup=structuredClone(b.privateRows);dup[3].id=dup[1].id;assert.equal(D.audit(dup).rejected_pairs,2);
+const moved=S.generate({day:'2028-02-29',ids:['R02']});
+assert.equal(moved.privateRows[1].expected.events[0].start,'2028-03-01 14:00');
+assert.throws(()=>S.generate({day:'2027-02-29'}));
+const init=b.setup.filter(r=>r.events.length);
+assert.equal(init.length,10);
+assert.equal(F.render(b.setup.find(r=>!r.events.length)),null);
+for(const x of init){
+ const ics=F.render(x,'2026-12-24T00:00:00Z');
+ assert.equal(ics.split('BEGIN:VEVENT').length-1,x.events.length);
+ assert(!ics.includes('ATTENDEE'));assert(!ics.includes('METHOD:REQUEST'));
+ assert(ics.endsWith('END:VCALENDAR\r\n'));
+ assert(ics.split('\r\n').every(s=>Buffer.byteLength(s)<=75));
+ for(const e of x.events)assert(ics.includes('DTSTART:'+new Date(e.start.replace(' ','T')+':00+08:00').toISOString().replace(/[-:]/g,'').replace('.000Z','Z')));
+}
+const p=structuredClone(init[0]);p.events[0].title='多字节文本'.repeat(22)+'\n结束,地点;一';
+const ics=F.render(p);
+assert(ics.includes('\\n结束\\,地点\\;一')||ics.replace(/\r\n /g,'').includes('\\n结束\\,地点\\;一'));
+assert(ics.split('\r\n').every(s=>Buffer.byteLength(s)<=75));
+const metrics=require('./quality_experiment').audit(b.privateRows);
+assert.equal(metrics.observations.matched,metrics.observations.tests);
+assert.equal(metrics.cases.filter(x=>x.expected_valid&&x.accepted).length,12);
+assert.equal(metrics.cases.filter(x=>!x.expected_valid&&!x.structural_accepted).length,48);
+console.log(JSON.stringify({old_pass:a.pass_pairs,current_pass:c.pass_pairs,initial_calendar_files:init.length,alternative_language:metrics.followup.map(x=>x.expected_valid===x.accepted),checksum:'generated fixtures checked'}));

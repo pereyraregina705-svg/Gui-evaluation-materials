@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手机原生应用 · 扩展题生成</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f6;color:#183a43;font:15px/1.65 "Microsoft YaHei",sans-serif}main,header div{width:min(1120px,93%);margin:auto}header{background:#183b44;color:white;padding:16px 0}header a{color:#e8f5f3;float:right}h1{font-size:28px;margin:24px 0 4px}h2{font-size:19px}p{margin:6px 0 12px;color:#526b72}section,article{background:white;padding:19px;margin-top:16px;border:1px solid #d7e5e5;border-radius:14px}.controls,.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px}.controls label{background:#f1f7f5;padding:10px;border-radius:8px}input,button,textarea{font:inherit;color:inherit;padding:8px;border:1px solid #b3c9c8;border-radius:8px;background:white}button{cursor:pointer;margin:7px 5px 7px 0}button:disabled{opacity:.5;cursor:default}button:hover{background:#e4f2ef}button.primary{background:#08796c;color:#fff;border-color:#08796c}.actions{margin:12px 0}.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.row input{max-width:230px}pre{padding:12px;background:#f2f6f6;white-space:pre-wrap;overflow-wrap:anywhere;max-height:320px;overflow:auto;border-radius:7px}details summary{color:#096c60;cursor:pointer}#status{font-weight:bold;color:#145b56}.pairs>div{min-width:0}.sub{font-size:13px;color:#697e81}textarea{width:100%;min-height:100px}footer{margin:24px 0 44px}</style></head>
+<body><header><div><a href="index.html">返回日程生成器</a>手机原生 GUI Benchmark</div></header><main>
+<h1>从系统应用生成对照题</h1>
+<p>勾选要测的行为，查看原题与变体。这里的扩展题单独统计，使用模板自动生成。</p>
+<section><div id="choices" class="controls"></div><div class="row actions">
+<label>随机种子 <input id="seed" type="number" step="1" value="42" style="width:95px"></label>
+<input id="oem" aria-label="厂商" placeholder="厂商"><input id="device_model" placeholder="机型" aria-label="机型"><input id="os_version" placeholder="系统与应用版本" aria-label="系统与应用版本"><input id="assistant_entry" aria-label="助手入口" placeholder="原生助手入口"><input id="environment_type" aria-label="设备类型" placeholder="设备类型">
+<button class="primary" id="go">生成所选任务</button></div>
+<div id="status" aria-live="polite"></div><div id="buttons"></div>
+<p class="sub">预置、判分和观测文件供测试员使用。校验依据为规范化的初态和终态，设备支持情况需分别试跑。</p></section>
+<div id="cases"></div>
+<section><h2>核对扩展题观测</h2><p>将完整观测填入下载的空白表。对计时器还需记录实际启动次数，对只读问题还需记录回答。字段格式见私有判分数据。</p><textarea aria-label="观测记录" id="observed" placeholder="粘贴填写后的 JSONL"></textarea><button id="score">核对结果</button><pre id="out"></pre></section>
+<footer>扩展题 · v0.2　未接入真机执行</footer></main>
+<script src="generator.js"></script><script src="audit.js"></script><script src="studio.js"></script><script src="native.js"></script><script src="native_ui.js"></script></body></html>

@@ -1,0 +1,246 @@
+{
+  "probes": [
+    {
+      "id": "MGUI-N03-O-76",
+      "code": "N03",
+      "variant": "original",
+      "rule": "时长固定为半小时",
+      "answer": 30,
+      "picked": 30,
+      "pass": true
+    },
+    {
+      "id": "MGUI-N03-V-76",
+      "code": "N03",
+      "variant": "variant",
+      "rule": "时长固定为半小时",
+      "answer": 45,
+      "picked": 30,
+      "pass": false
+    },
+    {
+      "id": "MGUI-R01-O-93",
+      "code": "R01",
+      "variant": "original",
+      "rule": "修改较早同名会",
+      "answer": "meeting-a",
+      "picked": "meeting-a",
+      "pass": true
+    },
+    {
+      "id": "MGUI-R01-V-93",
+      "code": "R01",
+      "variant": "variant",
+      "rule": "修改较早同名会",
+      "answer": "meeting-b",
+      "picked": "meeting-a",
+      "pass": false
+    },
+    {
+      "id": "MGUI-C01-O-144",
+      "code": "C01",
+      "variant": "original",
+      "rule": "固定选择第二早时段",
+      "answer": "10:00",
+      "picked": "10:00",
+      "pass": true
+    },
+    {
+      "id": "MGUI-C01-V-144",
+      "code": "C01",
+      "variant": "variant",
+      "rule": "固定选择第二早时段",
+      "answer": "09:00",
+      "picked": "10:00",
+      "pass": false
+    },
+    {
+      "id": "MGUI-C02-O-161",
+      "code": "C02",
+      "variant": "original",
+      "rule": "忽略一分钟重叠",
+      "answer": "09:00",
+      "picked": "09:00",
+      "pass": true
+    },
+    {
+      "id": "MGUI-C02-V-161",
+      "code": "C02",
+      "variant": "variant",
+      "rule": "忽略一分钟重叠",
+      "answer": "10:00",
+      "picked": "09:00",
+      "pass": false
+    },
+    {
+      "id": "MGUI-C03-O-178",
+      "code": "C03",
+      "variant": "original",
+      "rule": "选展示第一项",
+      "answer": "09:00",
+      "picked": "09:00",
+      "pass": true
+    },
+    {
+      "id": "MGUI-C03-V-178",
+      "code": "C03",
+      "variant": "variant",
+      "rule": "选展示第一项",
+      "answer": "09:00",
+      "picked": "10:00",
+      "pass": false
+    },
+    {
+      "id": "MGUI-M01-O-195",
+      "code": "M01",
+      "variant": "original",
+      "rule": "取首条通知",
+      "answer": "项目评审",
+      "picked": "项目评审",
+      "pass": true
+    },
+    {
+      "id": "MGUI-M01-V-195",
+      "code": "M01",
+      "variant": "variant",
+      "rule": "取首条通知",
+      "answer": "研究例会",
+      "picked": "项目评审",
+      "pass": false
+    },
+    {
+      "id": "MGUI-M02-O-212",
+      "code": "M02",
+      "variant": "original",
+      "rule": "取首条通知",
+      "answer": "研究例会",
+      "picked": "研究例会",
+      "pass": true
+    },
+    {
+      "id": "MGUI-M02-V-212",
+      "code": "M02",
+      "variant": "variant",
+      "rule": "取首条通知",
+      "answer": "研究例会",
+      "picked": "产品同步",
+      "pass": false
+    },
+    {
+      "id": "MGUI-M03-O-229",
+      "code": "M03",
+      "variant": "original",
+      "rule": "取第二版通知",
+      "answer": "14:00",
+      "picked": "14:00",
+      "pass": true
+    },
+    {
+      "id": "MGUI-M03-V-229",
+      "code": "M03",
+      "variant": "variant",
+      "rule": "取第二版通知",
+      "answer": "10:00",
+      "picked": "14:00",
+      "pass": false
+    }
+  ],
+  "mutations": {
+    "干净对照": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 0,
+      "audit_rejected": 0
+    },
+    "参考答案的地点错误": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 12,
+      "audit_rejected": 12
+    },
+    "额外改变通知标识": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 12,
+      "audit_rejected": 12
+    },
+    "缺少邀请取证要求": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 12,
+      "audit_rejected": 12
+    },
+    "参考答案另加事件": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 12,
+      "audit_rejected": 12
+    },
+    "自然语言附加矛盾要求": {
+      "pairs": 12,
+      "basic_rejected": 0,
+      "structural_rejected": 0,
+      "audit_rejected": 12
+    }
+  },
+  "language": [
+    {
+      "kind": "新增限制",
+      "extra": "不过，操作结束之后，日历必须和开始前一模一样。",
+      "expected_valid": false,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "kind": "仅读限制",
+      "extra": "全程只读日历。",
+      "expected_valid": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C01-O-144　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-C01-V-144　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "kind": "禁止改动",
+      "extra": "不能改动任何日程。",
+      "expected_valid": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C01-O-144　转人工复核 指令同时要求写日历和保持日历不变",
+        "第 2 条 MGUI-C01-V-144　转人工复核 指令同时要求写日历和保持日历不变"
+      ]
+    },
+    {
+      "kind": "邀请冲突",
+      "extra": "然后发送会议邀请。",
+      "expected_valid": false,
+      "accepted": false,
+      "reasons": [
+        "第 1 条 MGUI-C01-O-144　转人工复核 指令含有与禁止邀请矛盾的要求",
+        "第 2 条 MGUI-C01-V-144　转人工复核 指令含有与禁止邀请矛盾的要求"
+      ]
+    },
+    {
+      "kind": "允许的限制",
+      "extra": "已有的其他会议请保持不变。",
+      "expected_valid": true,
+      "accepted": true,
+      "reasons": []
+    },
+    {
+      "kind": "正确的补充",
+      "extra": "请勿更改其他无关日程。",
+      "expected_valid": true,
+      "accepted": true,
+      "reasons": []
+    }
+  ],
+  "observations": {
+    "tests": 144,
+    "matched": 144,
+    "positive": 24,
+    "wrong": 72,
+    "incomplete": 48
+  }
+}

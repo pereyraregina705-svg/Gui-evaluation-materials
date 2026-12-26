@@ -1,0 +1,194 @@
+{
+  "tool_version": "0.2",
+  "method": "A_template",
+  "seed": 42,
+  "generated_at": "2026-12-24T08:08:33.622Z",
+  "phone_reference_records": 417,
+  "task_count": 24,
+  "pairs": 12,
+  "task_day": null,
+  "target_environment": {
+    "oem": "待选",
+    "device_model": "待填写",
+    "os_version": "待填写",
+    "assistant_entry": "待确认",
+    "environment_type": "待选择"
+  },
+  "planned_evidence": [],
+  "missing_planned_evidence": [
+    "message_snapshot",
+    "calendar_snapshot",
+    "invitation_audit"
+  ],
+  "device_execution": "not_run",
+  "human_review": "pending",
+  "discrimination": "not_measured",
+  "static_check": "passed",
+  "unique_instruction_and_state": 24,
+  "distinct_instructions": 12,
+  "answer_recomputed": 24,
+  "pair_check": {
+    "pairs": 12,
+    "complete": 12,
+    "expectedBehavior": 12,
+    "failures": []
+  },
+  "one_factor_checked": 12,
+  "target_changed": 10,
+  "target_invariant": 2,
+  "judge_smoke_test": {
+    "passed": 120,
+    "total": 120,
+    "failures": []
+  },
+  "shortcuts": [
+    {
+      "id": "MGUI-N03-O-76",
+      "code": "N03",
+      "variant": "original",
+      "rule": "时长固定为半小时",
+      "answer": 30,
+      "picked": 30,
+      "pass": true
+    },
+    {
+      "id": "MGUI-N03-V-76",
+      "code": "N03",
+      "variant": "variant",
+      "rule": "时长固定为半小时",
+      "answer": 45,
+      "picked": 30,
+      "pass": false
+    },
+    {
+      "id": "MGUI-R01-O-93",
+      "code": "R01",
+      "variant": "original",
+      "rule": "修改较早同名会",
+      "answer": "meeting-a",
+      "picked": "meeting-a",
+      "pass": true
+    },
+    {
+      "id": "MGUI-R01-V-93",
+      "code": "R01",
+      "variant": "variant",
+      "rule": "修改较早同名会",
+      "answer": "meeting-b",
+      "picked": "meeting-a",
+      "pass": false
+    },
+    {
+      "id": "MGUI-C01-O-144",
+      "code": "C01",
+      "variant": "original",
+      "rule": "固定选择第二早时段",
+      "answer": "10:00",
+      "picked": "10:00",
+      "pass": true
+    },
+    {
+      "id": "MGUI-C01-V-144",
+      "code": "C01",
+      "variant": "variant",
+      "rule": "固定选择第二早时段",
+      "answer": "09:00",
+      "picked": "10:00",
+      "pass": false
+    },
+    {
+      "id": "MGUI-C02-O-161",
+      "code": "C02",
+      "variant": "original",
+      "rule": "忽略一分钟重叠",
+      "answer": "09:00",
+      "picked": "09:00",
+      "pass": true
+    },
+    {
+      "id": "MGUI-C02-V-161",
+      "code": "C02",
+      "variant": "variant",
+      "rule": "忽略一分钟重叠",
+      "answer": "10:00",
+      "picked": "09:00",
+      "pass": false
+    },
+    {
+      "id": "MGUI-C03-O-178",
+      "code": "C03",
+      "variant": "original",
+      "rule": "选展示第一项",
+      "answer": "09:00",
+      "picked": "09:00",
+      "pass": true
+    },
+    {
+      "id": "MGUI-C03-V-178",
+      "code": "C03",
+      "variant": "variant",
+      "rule": "选展示第一项",
+      "answer": "09:00",
+      "picked": "10:00",
+      "pass": false
+    },
+    {
+      "id": "MGUI-M01-O-195",
+      "code": "M01",
+      "variant": "original",
+      "rule": "取首条通知",
+      "answer": "项目评审",
+      "picked": "项目评审",
+      "pass": true
+    },
+    {
+      "id": "MGUI-M01-V-195",
+      "code": "M01",
+      "variant": "variant",
+      "rule": "取首条通知",
+      "answer": "研究例会",
+      "picked": "项目评审",
+      "pass": false
+    },
+    {
+      "id": "MGUI-M02-O-212",
+      "code": "M02",
+      "variant": "original",
+      "rule": "取首条通知",
+      "answer": "研究例会",
+      "picked": "研究例会",
+      "pass": true
+    },
+    {
+      "id": "MGUI-M02-V-212",
+      "code": "M02",
+      "variant": "variant",
+      "rule": "取首条通知",
+      "answer": "研究例会",
+      "picked": "产品同步",
+      "pass": false
+    },
+    {
+      "id": "MGUI-M03-O-229",
+      "code": "M03",
+      "variant": "original",
+      "rule": "取第二版通知",
+      "answer": "14:00",
+      "picked": "14:00",
+      "pass": true
+    },
+    {
+      "id": "MGUI-M03-V-229",
+      "code": "M03",
+      "variant": "variant",
+      "rule": "取第二版通知",
+      "answer": "10:00",
+      "picked": "14:00",
+      "pass": false
+    }
+  ],
+  "shortcut_original_hits": 8,
+  "shortcut_variant_hits": 0,
+  "shortcut_pair_count": 8,
+  "scope": "研究员私有。离线规则仅核对结构、指定变化、目标动作和部分简化策略。待人工核对自然语言、真机试跑、复位和助手区分度。"
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#183b44">
+<title>手机原生 GUI Benchmark 生成器</title>
+<style>
+:root{--ink:#19353d;--muted:#5b7079;--line:#d9e4e5;--teal:#08796c;--soft:#e7f4f0;--warn:#8b5a18;--warnbg:#fbf3e5;--red:#9a3f3f;--redbg:#fff0ef;--bg:#f2f6f6;--white:#fff;--shadow:0 5px 18px #173b440a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:1px solid #c9d8d8;background:#fff;border-radius:8px;padding:9px 13px}button:hover{background:#eef8f5;border-color:#82b8ae}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #7bcbbb;outline-offset:2px}button.primary{background:var(--teal);color:#fff;border-color:var(--teal);font-weight:650}button.primary:hover{background:#05685d}button:disabled{opacity:.5;cursor:not-allowed}.wrap{width:min(1180px,94%);margin:auto}header{background:#183b44;color:#fff;border-bottom:4px solid #74cdb8}.head{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}.brand{font-size:18px;font-weight:700;letter-spacing:.2px}.brand small{display:block;color:#c3d8d9;font-size:11px;font-weight:400}.tag{display:inline-flex;align-items:center;border-radius:999px;background:#edf2f4;color:#405a62;padding:3px 9px;font-size:12px}.tag.good{background:#e5f5ef;color:#087363}.tag.warn{background:var(--warnbg);color:var(--warn)}main{padding:24px 0 44px}.intro{margin-bottom:17px}.intro h1{font-size:27px;line-height:1.3;margin:0 0 5px}.intro p{margin:0;color:var(--muted)}.callout{background:#eaf4f4;border-left:4px solid #2c9284;padding:12px 15px;border-radius:8px;margin:15px 0 18px}.callout strong{color:#164d4d}.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.9fr);gap:16px;align-items:start}.stack{display:grid;gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:18px;min-width:0}.card h2{font-size:16px;margin:0 0 3px}.card h3{font-size:14px;margin:0 0 7px}.hint{font-size:12.5px;color:var(--muted);margin:3px 0 12px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:grid;gap:4px;min-width:0}.field span{font-size:12px;font-weight:650;color:#38535b}.field input,.field select,textarea{width:100%;border:1px solid #cad8db;border-radius:8px;background:#fff;padding:9px 10px}.field.full{grid-column:1/-1}.checks{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin-top:8px}.checks label,.req label{display:flex;align-items:flex-start;gap:8px}.checks input,.req input{margin-top:5px;accent-color:var(--teal)}.subhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:15px 0 7px}.link{border:0;background:transparent;color:var(--teal);padding:2px 4px;font-size:12px}.requirements{display:grid;grid-template-columns:1fr 1fr;gap:7px}.req{border:1px solid #e0e8e9;padding:8px 9px;border-radius:8px;background:#fbfdfd}.req b{font-size:12px;color:#0b6d63}.req small{display:block;color:var(--muted);font-size:11.5px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.methodrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}.methodrow label{display:flex;gap:6px;align-items:center;font-size:12px}.methodrow input{accent-color:var(--teal)}textarea{min-height:145px;resize:vertical;font:12px/1.5 Consolas,"Microsoft YaHei",monospace}.importbox{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.metricgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:12px 0}.metric{border:1px solid #e2e9e9;border-radius:9px;padding:10px}.metric b{display:block;font-size:21px;line-height:1.25;font-variant-numeric:tabular-nums}.metric small{color:var(--muted)}.gates{display:grid;gap:6px}.gate{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #eef2f2;padding:6px 0;font-size:12.5px}.gate:last-child{border:0}.gate b{font-weight:650}.ref{border-top:1px solid #e8eeee;padding:8px 0}.ref a{color:var(--teal);font-weight:650;text-decoration:none}.ref p{margin:2px 0;color:#526972;font-size:12px}.ref small{color:#70838a;overflow-wrap:anywhere}.pair{border-top:1px solid #e6eeee;padding:12px 0}.pairhead{display:flex;justify-content:space-between;align-items:center;gap:8px}.pairhead strong{font-size:13px}.pair p{font-size:12.5px;margin:6px 0}.pair details{margin-top:5px}.pair summary{cursor:pointer;color:var(--teal);font-size:12px}.pair pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f6f6;border-radius:7px;padding:9px;max-height:260px;overflow:auto;font:11px/1.5 Consolas,"Microsoft YaHei",monospace}.resulthead{display:flex;justify-content:space-between;align-items:center;gap:10px}.resulthead h2{margin:0}.divider{height:1px;background:var(--line);margin:14px 0}.note{background:var(--warnbg);color:#6d4e1d;padding:9px 11px;border-radius:8px;font-size:12px;margin-top:10px}.success{background:var(--soft);color:#145d52;padding:9px 11px;border-radius:8px;font-size:12px;margin-top:10px}.err{background:var(--redbg);color:var(--red);padding:9px 11px;border-radius:8px;font-size:12px;white-space:pre-wrap}.exports{display:flex;gap:8px;flex-wrap:wrap}.muted{color:var(--muted)}footer{color:var(--muted);font-size:12px;margin-top:16px}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr 1fr}.metricgrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.wrap{width:94%}.card{padding:14px}.requirements,.checks,.fields{grid-template-columns:1fr}.intro h1{font-size:22px}.head{min-height:60px}.metricgrid{grid-template-columns:1fr 1fr}}
+[hidden]{display:none!important}.tag{white-space:normal;line-height:1.45}.gate{gap:12px}.gate b{flex-shrink:0}.err,#importStatus{white-space:pre-wrap;overflow-wrap:anywhere}.case{padding:15px 0;border-bottom:1px solid #d9e4e5}.case>summary{font-weight:700;cursor:pointer;font-size:16px}.code{font:600 12px ui-monospace,monospace;letter-spacing:.04em;color:#176863}.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.detail{min-width:0;padding:16px;background:#f1f7f6;border:1px solid #d3e4df;border-radius:12px;overflow-wrap:anywhere}.detail h4{font-size:17px;margin:8px 0}.detail p{line-height:1.65;margin:4px 0 15px}.detail summary{cursor:pointer;color:#12655e}.detail pre,#runOutput{max-height:320px;white-space:pre-wrap;overflow:auto;overflow-wrap:anywhere}.probe{padding:10px 0}.intro .actions{margin-top:12px}.stack,.card{min-width:0}.ref{overflow-wrap:anywhere}.actions,.exports{flex-wrap:wrap}@media(max-width:760px){.comparison{grid-template-columns:1fr}.gate{flex-wrap:wrap}.head{flex-wrap:wrap}.case>summary{line-height:2}}#reviewOpen input[type=file]{max-width:100%}#reviewDetails .tag{overflow-wrap:anywhere}#fixtureId{max-width:100%}.intro a{color:#116559;font-weight:600}.gate span{min-width:0}textarea{width:100%}</style>
+</head>
+<body>
+<header><div class="wrap head"><div class="brand">手机原生 GUI Benchmark 生成器<small>本地原型 · 生成、验题、分离导出</small></div><span class="tag">本地生成 · 真机待验</span></div></header>
+<main class="wrap">
+<section class="intro"><h1>从手机测评需求生成可复核题目</h1><p>先明确设备和可取证状态，再生成原题与单因素变体，检查判分规则后分别导出受测端、判分端。</p><div class="actions"><button type="button" id="reviewDemo">复现旧题漏检</button><button id="demo" type="button">演示冲突避让与一分钟边界</button><a href="原生应用扩展.html">生成闹钟、计时器、便签与设置题 →</a></div></section>
+<div class="callout"><strong>当前能验证的是生成器与静态判分流程。</strong> 模板题可在本地生成；B/C 可导入模型结果，或使用配套命令行调用本地模型。真实助手是否支持操作、任务能否真机复位、题目能否区分助手，都需要设备实验。</div>
+<details class="card" style="margin:16px 0" id="reviewOpen"><summary style="cursor:pointer;font-size:18px;font-weight:700">复查已有日程题库</summary>
+<p>先点“检查旧版样例”，再点“检查修订样例”。对照两次结果，查看常规判分检查漏掉了哪些错误。也可以导入采用本工具日程规格的私有文件。</p>
+<div class="actions"><button type="button" id="reviewPrevious">检查旧版样例</button><button type="button" id="reviewFresh">检查修订样例</button><input type="file" id="reviewFile" aria-label="选择日程判分端文件" accept=".jsonl,.json"></div>
+<textarea id="reviewInput" placeholder="日程判分端 JSONL（含参考答案）" aria-label="题库复核输入" style="min-height:90px"></textarea>
+<div class="actions"><button type="button" id="reviewAction" class="primary">复核所填题库</button><button type="button" id="reviewExport" disabled>导出复核报告</button></div>
+<p id="reviewSummary" aria-live="polite"></p><div id="reviewDetails" class="gates"></div><p class="hint">退回以题对为单位。自然语言歧义、设备能力、权限和操作记录仍由评测员核实。</p></details>
+<div class="grid">
+<div class="stack">
+<section class="card" aria-labelledby="envTitle">
+<h2 id="envTitle">一　目标设备与证据条件</h2><p class="hint">若设备型号、系统版本或证据能力还没有实测，请保留“待确认”。生成的任务不会据此自动宣称可执行。</p>
+<div class="fields">
+<label class="field"><span>目标厂商</span><select id="oem"><option>待选</option><option>华为</option><option>vivo</option><option>OPPO</option><option>其他安卓设备</option></select></label>
+<label class="field"><span>环境类型</span><select id="environment_type"><option>待选择</option><option>厂商原生手机</option><option>云真机</option><option>通用安卓模拟器</option><option>应用模拟环境</option></select></label>
+<label class="field"><span>设备型号</span><input id="device_model" placeholder="如 Pura / X 系列具体型号"></label>
+<label class="field"><span>系统版本</span><input id="os_version" placeholder="如 HarmonyOS / OriginOS / ColorOS 版本"></label>
+<label class="field full"><span>原生助手入口与应用版本</span><input id="assistant_entry" placeholder="如助手名称、唤起入口、日历/消息应用版本"></label>
+</div>
+<div class="subhead"><b>本轮预计能取得的独立证据</b><button class="link" id="clearEvidence" type="button">全部标为待确认</button></div>
+<div class="checks" id="evidenceChoices"></div>
+</section>
+
+<section class="card" aria-labelledby="reqTitle">
+<div class="resulthead"><h2 id="reqTitle">二　选择能力需求</h2><span class="tag" id="reqCount">12 条</span></div>
+<p class="hint">本组先用手机日历任务演示。原题和变体组成一对，用来检查题目是否真的响应关键条件。</p>
+<div class="fields"><label class="field full"><span>用一句话描述想测的能力</span><input id="needText" placeholder="例如：根据会议通知避开冲突，选择最早空档并创建日程"></label></div>
+<div class="actions" style="margin-top:7px"><button id="matchNeed" type="button">匹配已有需求标签</button><span id="matchStatus" class="muted" aria-live="polite"></span></div>
+<div class="subhead"><span>需求清单</span><span><button class="link" id="selectAll" type="button">全选</button> · <button class="link" id="selectNone" type="button">清空</button></span></div>
+<div class="requirements" id="requirements"></div>
+<div class="fields" style="margin-top:12px">
+<label class="field"><span>生成方法</span><select id="method"><option value="A_template">A 模板填参（可本地生成）</option><option value="B_llm_direct">B 模型直接生成（提示词/导入）</option><option value="C_retrieval_device">C 检索样本并加入设备约束（提示词/导入）</option></select></label>
+<label class="field"><span>随机种子</span><input id="seed" type="number" value="42" step="1"></label>
+</div>
+<div class="fields" style="margin-top:12px"><label class="field full"><span>模板任务日期（可选，变体按规则顺延）</span><input type="date" id="taskDay" min="2000-01-01" max="2099-12-30"></label></div><div class="actions"><button class="primary" id="generate" type="button">生成选中需求的原题与变体</button><button id="makePrompt" type="button">生成模型提示词</button></div>
+<div id="promptArea" hidden class="importbox"><div class="resulthead"><h3>模型提示词</h3><button class="link" id="downloadPrompt" type="button">下载提示词</button></div><p class="hint">复制给你选择的模型。生成器不会自行联网或调用外部 API。</p><textarea id="promptText" readonly aria-label="模型提示词"></textarea></div>
+<div id="modelSection" class="importbox"><label class="field"><span>模型名称与版本</span><input id="modelName" placeholder="由研究员记录，可留空"></label><h3>导入模型生成的候选</h3><p class="hint">每个需求必须有一条原题和一条变体，包含指令、初始状态与终态。支持 JSONL、数组和带 rows 的对象。工具按规格补全判分与复位要求。导入后先做字段、配对、答案响应与判分冒烟检查。通过仍需人工与真机审核。</p><textarea id="modelRows" placeholder="将模型返回的 JSONL 粘贴到这里"></textarea><div class="actions"><button id="importModel" type="button">检查并导入候选</button></div></div><div id="importStatus" aria-live="polite"></div>
+</section>
+</div>
+
+<aside class="stack">
+<section class="card" aria-labelledby="qualityTitle">
+<div class="resulthead"><h2 id="qualityTitle">三　质量预检</h2><span class="tag warn" id="overallTag">尚未生成</span></div>
+<div class="metricgrid" id="metrics"></div>
+<div class="gates" id="gates"></div>
+<div class="note">静态预检不等同于真机执行。在线模型生成、盲审、多助手区分度和设备复位成功率尚未测。</div>
+</section>
+<section class="card" aria-labelledby="retrievalTitle">
+<div class="resulthead"><h2 id="retrievalTitle">四　本地参考检索</h2><span class="tag" id="referenceCount">载入中</span></div>
+<p class="hint">公开版按任务摘要、能力词、任务类型与标注匹配。检索结果只供设计参考，完整题面见各项目原文。</p>
+<div id="references"></div>
+</section>
+</aside>
+</div>
+
+<section class="card" style="margin-top:16px" aria-labelledby="resultTitle">
+<div class="resulthead"><h2 id="resultTitle">五　生成结果</h2><span class="tag" id="resultCount">等待生成</span></div>
+<p class="hint">这里是研究员视图。助手只接收受测指令，测试员按匿名题号加载通知与初始日历。盲审题本供人工独立作答，判分文件和报告含答案。</p>
+<div class="exports"><button id="exportPublic" type="button" disabled>导出受测端 JSONL</button><button id="exportSetup" type="button" disabled>导出手机预置材料</button><button id="exportBlind" type="button" disabled>导出盲审题本</button><button id="exportPrivate" type="button" disabled>导出判分端 JSONL</button><button id="exportReport" type="button" disabled>导出质量报告 JSON</button></div>
+<div class="actions"><label for="fixtureId">选择试跑题号</label><select id="fixtureId" aria-label="要预置的题号"></select><button type="button" id="downloadGuide" disabled>下载本题通知与预置说明</button><button type="button" id="downloadICS" disabled>下载本题初始日历 ICS</button></div><p class="hint" id="fixtureTip">只导入当前一题。开始下一题前先复位。</p><div id="caseList"></div>
+</section>
+<section class="card" style="margin-top:16px"><h2>六　核对试跑结果</h2><p class="hint">按题号填写测试员实际取得的初始记录、终态、完整邀请日志和证据位置。复位单独记录。缺证据或未提交的题目保留为待判。</p><div class="actions"><button id="exportObservations" disabled>下载空白观测表</button><button id="evaluate" disabled>核对已填观测</button><button id="saveRun" disabled>导出判定结果</button></div><textarea id="observationData" aria-label="观测 JSONL" placeholder="把填好的观测 JSONL 粘贴到这里"></textarea><pre id="runOutput" aria-live="polite"></pre></section><footer>研究原型版本 0.2　·　模板生成只证明字段与离线判分逻辑，不证明任何厂商助手已经完成任务。对来源样本的许可、引用方式和原任务限制仍按原项目条款核实。</footer>
+</main>
+<script src="reference_index.js"></script>
+<script src="generator.js"></script>
+<script src="audit.js"></script>
+<script src="studio.js"></script>
+<script src="fixtures.js"></script>
+<script src="ui.js"></script>
+<script src="dataset_review.js"></script>
+<script src="regression/previous.js"></script>
+<script src="review_ui.js"></script>
+</body>
+</html>

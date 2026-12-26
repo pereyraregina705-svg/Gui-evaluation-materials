@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "tasks": 12,
+  "pairs": 6,
+  "checks": 36,
+  "passed": 36,
+  "answer_recomputed": 12,
+  "device_execution": "not_run",
+  "scope": "原生应用扩展示例。独立统计，不计入三方法对照。"
+}

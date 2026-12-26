@@ -1,0 +1,212 @@
+{
+  "panel10": [
+    {
+      "label": "MGUI-C01-O-144",
+      "prediction": "10:00",
+      "reference": "10:00"
+    },
+    {
+      "label": "MGUI-C01-V-144",
+      "prediction": "09:00",
+      "reference": "09:00"
+    },
+    {
+      "label": "MGUI-C02-O-161",
+      "prediction": "09:00",
+      "reference": "09:00"
+    },
+    {
+      "label": "MGUI-C02-V-161",
+      "prediction": "10:00",
+      "reference": "10:00"
+    },
+    {
+      "label": "MGUI-C03-O-178",
+      "prediction": "09:00",
+      "reference": "09:00"
+    },
+    {
+      "label": "MGUI-C03-V-178",
+      "prediction": "09:00",
+      "reference": "09:00"
+    },
+    {
+      "label": "EXTRA-D1a",
+      "prediction": "09:00",
+      "reference": "09:00"
+    },
+    {
+      "label": "EXTRA-D1b",
+      "prediction": "10:00",
+      "reference": "10:00"
+    },
+    {
+      "label": "EXTRA-D2a",
+      "prediction": "09:00",
+      "reference": "09:00"
+    },
+    {
+      "label": "EXTRA-D2b",
+      "prediction": "10:00",
+      "reference": "10:00"
+    }
+  ],
+  "conflictCases": 465,
+  "missed": 196,
+  "freeCases": 465,
+  "falseAlarm": 0,
+  "total": 930,
+  "fullRuleCorrect": 930,
+  "byMinutes": [
+    {
+      "duration": 1,
+      "total": 30,
+      "missed": 27
+    },
+    {
+      "duration": 2,
+      "total": 29,
+      "missed": 25
+    },
+    {
+      "duration": 3,
+      "total": 28,
+      "missed": 23
+    },
+    {
+      "duration": 4,
+      "total": 27,
+      "missed": 21
+    },
+    {
+      "duration": 5,
+      "total": 26,
+      "missed": 19
+    },
+    {
+      "duration": 6,
+      "total": 25,
+      "missed": 17
+    },
+    {
+      "duration": 7,
+      "total": 24,
+      "missed": 15
+    },
+    {
+      "duration": 8,
+      "total": 23,
+      "missed": 13
+    },
+    {
+      "duration": 9,
+      "total": 22,
+      "missed": 11
+    },
+    {
+      "duration": 10,
+      "total": 21,
+      "missed": 9
+    },
+    {
+      "duration": 11,
+      "total": 20,
+      "missed": 7
+    },
+    {
+      "duration": 12,
+      "total": 19,
+      "missed": 5
+    },
+    {
+      "duration": 13,
+      "total": 18,
+      "missed": 3
+    },
+    {
+      "duration": 14,
+      "total": 17,
+      "missed": 1
+    },
+    {
+      "duration": 15,
+      "total": 16,
+      "missed": 0
+    },
+    {
+      "duration": 16,
+      "total": 15,
+      "missed": 0
+    },
+    {
+      "duration": 17,
+      "total": 14,
+      "missed": 0
+    },
+    {
+      "duration": 18,
+      "total": 13,
+      "missed": 0
+    },
+    {
+      "duration": 19,
+      "total": 12,
+      "missed": 0
+    },
+    {
+      "duration": 20,
+      "total": 11,
+      "missed": 0
+    },
+    {
+      "duration": 21,
+      "total": 10,
+      "missed": 0
+    },
+    {
+      "duration": 22,
+      "total": 9,
+      "missed": 0
+    },
+    {
+      "duration": 23,
+      "total": 8,
+      "missed": 0
+    },
+    {
+      "duration": 24,
+      "total": 7,
+      "missed": 0
+    },
+    {
+      "duration": 25,
+      "total": 6,
+      "missed": 0
+    },
+    {
+      "duration": 26,
+      "total": 5,
+      "missed": 0
+    },
+    {
+      "duration": 27,
+      "total": 4,
+      "missed": 0
+    },
+    {
+      "duration": 28,
+      "total": 3,
+      "missed": 0
+    },
+    {
+      "duration": 29,
+      "total": 2,
+      "missed": 0
+    },
+    {
+      "duration": 30,
+      "total": 1,
+      "missed": 0
+    }
+  ]
+}

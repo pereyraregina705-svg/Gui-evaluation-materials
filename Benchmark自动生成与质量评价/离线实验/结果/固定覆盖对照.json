@@ -1,0 +1,96 @@
+{
+  "start": {
+    "three": 406,
+    "four": 3654
+  },
+  "results": {
+    "反馈贪心": [
+      {
+        "pairs": [
+          1
+        ],
+        "threePointSurvivors": 130,
+        "fourPointSurvivors": 1630,
+        "referenceCorrect": 8
+      },
+      {
+        "pairs": [
+          1,
+          2
+        ],
+        "threePointSurvivors": 25,
+        "fourPointSurvivors": 575,
+        "referenceCorrect": 10
+      },
+      {
+        "pairs": [
+          1,
+          2,
+          3
+        ],
+        "threePointSurvivors": 0,
+        "fourPointSurvivors": 125,
+        "referenceCorrect": 12
+      }
+    ],
+    "等距甲": [
+      {
+        "pairs": [
+          0
+        ],
+        "threePointSurvivors": 406,
+        "fourPointSurvivors": 3654,
+        "referenceCorrect": 8
+      },
+      {
+        "pairs": [
+          0,
+          2
+        ],
+        "threePointSurvivors": 130,
+        "fourPointSurvivors": 1630,
+        "referenceCorrect": 10
+      },
+      {
+        "pairs": [
+          0,
+          2,
+          4
+        ],
+        "threePointSurvivors": 25,
+        "fourPointSurvivors": 575,
+        "referenceCorrect": 12
+      }
+    ],
+    "等距乙": [
+      {
+        "pairs": [
+          1
+        ],
+        "threePointSurvivors": 130,
+        "fourPointSurvivors": 1630,
+        "referenceCorrect": 8
+      },
+      {
+        "pairs": [
+          1,
+          3
+        ],
+        "threePointSurvivors": 25,
+        "fourPointSurvivors": 575,
+        "referenceCorrect": 10
+      },
+      {
+        "pairs": [
+          1,
+          3,
+          5
+        ],
+        "threePointSurvivors": 0,
+        "fourPointSurvivors": 125,
+        "referenceCorrect": 12
+      }
+    ]
+  },
+  "scope": "四点规则事后增加，未用于选题。不是独立盲测。"
+}

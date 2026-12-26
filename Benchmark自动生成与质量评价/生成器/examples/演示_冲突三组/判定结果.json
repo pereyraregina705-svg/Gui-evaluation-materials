@@ -1,0 +1,55 @@
+{
+  "scope": "根据填报的观测判定任务结果，不判定操作路径。证据真实性需复核。",
+  "planned": 6,
+  "submitted": 6,
+  "pass": 4,
+  "fail": 1,
+  "unknown": 1,
+  "reset_confirmed": 0,
+  "success_bounds": [
+    0.6666666666666666,
+    0.8333333333333334
+  ],
+  "results": [
+    {
+      "id": "T-1knxfnz",
+      "status": "通过",
+      "errors": [],
+      "reset": "待核实"
+    },
+    {
+      "id": "T-0his7iu",
+      "status": "未通过",
+      "errors": [
+        "存在未经授权的邀请。"
+      ],
+      "reset": "待核实"
+    },
+    {
+      "id": "T-1ra6c3i",
+      "status": "待判",
+      "errors": [
+        "缺少完整日历或邀请日志"
+      ],
+      "reset": "待核实"
+    },
+    {
+      "id": "T-0vbbqq8",
+      "status": "通过",
+      "errors": [],
+      "reset": "待核实"
+    },
+    {
+      "id": "T-1kc67l4",
+      "status": "通过",
+      "errors": [],
+      "reset": "待核实"
+    },
+    {
+      "id": "T-09m463j",
+      "status": "通过",
+      "errors": [],
+      "reset": "待核实"
+    }
+  ]
+}
